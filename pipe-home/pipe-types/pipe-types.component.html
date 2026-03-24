@@ -1,0 +1,23 @@
+
+<div class="card">
+    <div class="card-body">
+      <h5>Date pipe : <p>{{ myDate | date:'dd MMM yyyy' }}</p></h5>
+      <h5>UpperCasePipe : <p>{{ 'Hello World' | uppercase }}</p></h5>
+      <h5>LowerCasePipe : <p>{{ 'Hello World' | lowercase }}</p></h5>
+      <h5>DecimalPipe : <p>{{ 1234.5678 | number:'1.2-3' }}</p></h5>
+      <h5>PercentPipe: <p>{{ 0.75 | percent }}</p></h5>
+      <h5>CurrencyPipe : <p>{{ 'Hello World' | uppercase }}</p></h5>
+      <h5>PercentPipe : <p>{{ 'Hello World' | uppercase }}</p></h5>
+      <h5>SlicePipe : <p>{{ 'Hello World' | uppercase }}</p></h5>
+      <h5>JsonPipe: <div *ngIf="data">{{ data | async }}</div></h5>
+      <h5>Custom Pipe : <p>{{ myDate | date:'MMM dd, yyyy' }}</p></h5>
+      <h5>TitleCasePipe: <p>{{ 'hello world' | titlecase }}</p></h5>
+      <h5>KeyValuePipe:: <ul>
+        <div *ngIf="user">
+            <p>{{ user.name | uppercase }}</p>
+            <p>{{ user.age | number:'1.0-0' }}</p>
+            <p>{{ user.occupation | titlecase }}</p>
+          </div>
+      </ul></h5>
+    </div>
+  </div>

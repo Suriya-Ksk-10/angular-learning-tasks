@@ -1,0 +1,9 @@
+
+<p>Item List</p>
+<ul>
+  <li *ngFor="let item of items$ | async">
+    {{ item.id }}
+    {{item.name}}
+
+  </li>
+</ul>

@@ -1,0 +1,8 @@
+<p>attribute-directives works!</p>
+<p>NgClass:</p>
+<button [ngClass]="isActive ? 'active-button' : 'inactive-button'" (click)="clickActive()">Click me</button>
+<p>NgStyle</p>
+<div [ngStyle]="{'width': progress + '%', 'background-color': progress < 50 ? 'red' : 'green'}" class="progress-bar"></div>
+<p>NgModel:</p>
+<input [(ngModel)]="username" placeholder="Enter your username">
+<p>{{username}}</p>

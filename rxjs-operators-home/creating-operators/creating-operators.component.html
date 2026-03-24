@@ -1,0 +1,104 @@
+<h5>of Operators :</h5>
+<div *ngFor="let value of emittedValues">
+    {{ value }}
+</div>
+<h5>Ajax Operators</h5>
+
+<div class="card" style="width: 18rem;">
+    <div class="card-body">
+        <div *ngIf="loading">
+            Loading data...
+        </div>
+
+        <div *ngIf="error">
+            {{ error }}
+        </div>
+
+        <div *ngIf="data">
+            <h2>Data fetched:</h2>
+            <pre>{{ data | json }}</pre>
+        </div>
+
+    </div>
+</div>
+
+<h5>iif Operators</h5>
+<p>Conditional Observable</p>
+<p>{{ message$ | async }}</p>
+
+<h5>defer Operators<h5>
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <button (click)="deferGenerateRandomNumber()">Generate Random Number</button>
+                <p>Random Number: {{ randomNumber }}</p>
+            </div>
+        </div>
+
+        <h5>empty Operators</h5>
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+               
+                <button (click)="start()">Start</button>
+            </div>
+        </div>
+
+        <h5>from Operators</h5>
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <button (click)="startFrom()">From Start</button>
+            </div>
+        </div>
+
+        <h5>FromEvent Operators</h5>
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+               
+                <button #myButton>Click Me</button>
+            </div>
+        </div>
+
+        <h5>Range Operators</h5>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+               
+                <button (click)="startRange()">Start</button>
+            </div>
+        </div>
+
+        <h5>Timer Operators</h5>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+               
+                <button (click)="startTimer()">Start</button>
+            </div>
+        </div>
+
+        <h5>Error Operators</h5>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+
+                <button (click)="startError()">Start</button>
+            </div>
+        </div>
+
+
+        <h5>Generate Operators</h5>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+               
+                <button (click)="startGenerate()">Start</button>
+            </div>
+        </div>
+
+        <h5>Interval Operators</h5>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                
+                <button (click)="startInterval()">Start</button>
+            </div>
+        </div>

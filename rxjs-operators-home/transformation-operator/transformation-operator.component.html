@@ -1,0 +1,134 @@
+<div class="text-center">
+    <h5 class="text-center">Buffer Operator Example</h5>
+    <br>
+    <button (click)="startBufferSample()">Start Buffer (Sample)</button>
+    <br>
+    <br>
+    <button (click)="startBufferTime()">Start Buffer (Time)</button>
+    <p>Buffered Values: {{ bufferedValues }}</p>
+
+    <div>
+        <button (click)="startBufferCount()">Start BufferCount</button>
+        <button (click)="startBufferToggle()">Start BufferToggle</button>
+        <button (click)="startBufferWhen()">Start BufferWhen</button>
+        <p>Buffered Values: {{ bufferedValuesTwo | json }}</p>
+    </div>
+
+    <br>
+    <br>
+    <div>
+        <h5 class="text-center">Concat Operator Example</h5>
+        <div>
+            <button (click)="startConcatMap()">Start concatMap</button>
+            <p>ConcatMap Result: {{ concatMapResult }}</p>
+        </div>
+        <div>
+            <button (click)="startConcatMapTo()">Start concatMapTo</button>
+            <p>ConcatMapTo Result: {{ concatMapToResult }}</p>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <div>
+        <h5 class="text-center">Exhaust Operator Example</h5>
+        <p>Exhaust and ExhaustMap Operators Example</p>
+        <button (click)="startExhaust()">Start exhaust</button>
+        <p>Exhaust Result: {{ exhaustResult }}</p>
+
+        <button (click)="startExhaustMap()">Start exhaustMap</button>
+        <p>ExhaustMap Result: {{ exhaustMapResult }}</p>
+    </div>
+
+    <br>
+    <br>
+    <div>
+        <div>
+            <h5>expand and groupBy Operators Example</h5>
+            <button (click)="startExpand()">Start expand</button>
+            <p>Expand Result: {{ expandResult | json }}</p>
+
+            <button (click)="startGroupBy()">Start groupBy</button>
+            <p>GroupBy Result:</p>
+            <ul>
+                <li *ngFor="let group of groupByResult">
+                    Key: {{ group.key }} | Values: {{ group.values | json }}
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div>
+        <h5>map and mapTo Operators Example</h5>
+        <button (click)="startMap()">Start map</button>
+        <p>Map Result: {{ mapResult }}</p>
+
+        <button (click)="startMapTo()">Click Me</button>
+        <p>MapTo Result: {{ mapToResult }}</p>
+    </div>
+    <br>
+    <br>
+    <div>
+        <h5>MergeMap, MergeMapTo, and MergeScan Operators Example</h5>
+        <button (click)="startMergeMap()">Start mergeMap</button>
+        <p>MergeMap Result: {{ mergeMapResult }}</p>
+
+        <button (click)="startMergeMapTo()">Start mergeMapTo</button>
+        <p>MergeMapTo Result: {{ mergeMapToResult }}</p>
+
+        <button (click)="startMergeScan()">Start mergeScan</button>
+        <p>MergeScan Result: {{ mergeScanResult }}</p>
+    </div>
+
+    <div>
+        <h2>Pairwise, Partition, and Pluck Operators Example</h2>
+        <button (click)="startPairwise()">Start pairwise</button>
+        <p>Pairwise Result: {{ pairwiseResult | json }}</p>
+      
+        <button (click)="startPartition()">Start partition</button>
+        <p>Partition Result:</p>
+        <ul>
+          <li *ngFor="let group of partitionResult[0]">Positive: {{ group | json }}</li>
+          <li *ngFor="let group of partitionResult[1]">Negative: {{ group | json }}</li>
+        </ul>
+      
+        <button (click)="startPluck()">Start pluck</button>
+        <p>Pluck Result: {{ pluckResult }}</p>
+      </div>
+      
+      <div>
+        <h5>Scan SwitchScan SwitchMap SwitchMapTo Operators Example</h5>
+        <button (click)="startScan()">Start scan</button>
+        <p>Scan Result: {{ scanResult }}</p>
+      
+        <button (click)="startSwitchScan()">Start switchScan</button>
+        <p>SwitchScan Result: {{ switchScanResult }}</p>
+      
+        <button (click)="startSwitchMap()">Start switchMap</button>
+        <p>SwitchMap Result: {{ switchMapResult }}</p>
+      
+        <button (click)="startSwitchMapTo()">Start switchMapTo</button>
+        <p>SwitchMapTo Result: {{ switchMapToResult }}</p>
+      </div>
+      
+      <div>
+        <h2> Windowing Operators Example</h2>
+        <button (click)="startWindow()">Start window</button>
+        <p>Window Result: {{ windowResult }}</p>
+      
+        <button (click)="startWindowCount()">Start windowCount</button>
+        <p>WindowCount Result: {{ windowCountResult | json }}</p>
+      
+        <button (click)="startWindowTime()">Start windowTime</button>
+        <p>WindowTime Result: {{ windowTimeResult | json }}</p>
+      
+        <button (click)="startWindowToggle()">Start windowToggle</button>
+        <p>WindowToggle Result: {{ windowToggleResult | json }}</p>
+      
+        <button (click)="startWindowWhen()">Start windowWhen</button>
+        <p>WindowWhen Result: {{ windowWhenResult | json }}</p>
+      </div>
+      
+</div>

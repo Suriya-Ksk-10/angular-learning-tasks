@@ -1,0 +1,97 @@
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">combineLatest : </h5>
+        <div class="card-body">
+            <div>
+                <label for="input1">Input 1:</label>
+                <input id="input1" type="text" [(ngModel)]="inputValue1" />
+                <br>
+                <label for="input2">Input 2:</label>
+                <input id="input2" type="text" [(ngModel)]="inputValue2" />
+                <br><br>
+                <button (click)="combineLatestInputs()">Combine Latest Inputs</button>
+                <br><br>
+                <p>Combined Value: {{ combinedValue }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">concat : </h5>
+        <div class="card-body">
+            <div>
+                <div>
+                    <button (click)="concatRequests()">Concatenate Requests</button>
+                    <p>Concatenated Response: {{ concatenatedResponse }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">forkJoin : </h5>
+        <div class="card-body">
+            <div>
+                <button (click)="forkJoinRequests()">ForkJoin Requests</button>
+                <p>ForkJoined Response: {{ forkJoinedResponse }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">merge : </h5>
+        <div class="card-body">
+            <div>
+                <button (click)="mergeStreams()">Merge Streams</button>
+                <p>Merged Data:</p>
+                <ul>
+                  <li *ngFor="let data of mergedData">{{ data }}</li>
+                </ul>
+              </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">partition : </h5>
+        <div class="card-body">
+            <div>
+                <p>Numbers: {{ numbers }}</p>
+                <p>Even Numbers: {{ evenNumbers }}</p>
+                <p>Odd Numbers: {{ oddNumbers }}</p>
+                <button (click)="partitionNumbers()">Partition Numbers</button>
+              </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">race : </h5>
+        <div class="card-body">
+            <div>
+                <button (click)="raceObservables()">Race Observables</button>
+                <p>Winner: {{ raceWinner }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<div class=" d-flex justify-content-center">
+    <div class="card" style="width: 28rem;">
+        <h5 class="text-primary">zip : </h5>
+        <div class="card-body">
+            <div>
+                <button (click)="zipObservables()">Zip Observables</button>
+                <p>Zipped Values: {{ zippedValues }}</p>
+            </div>
+        </div>
+    </div>
+</div>

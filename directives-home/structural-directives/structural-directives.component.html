@@ -1,0 +1,47 @@
+<br>
+
+<p>NgIF :</p>
+
+<div *ngIf="showElement">This element is shown conditionally.</div>
+
+<br>
+
+<p>NgFor :</p>
+
+<ul>
+    <li *ngFor="let item of items">{{ item }}</li>
+</ul>
+
+<br>
+
+<p>NgSwitch :</p>
+<div [ngSwitch]="condition">
+    <p *ngSwitchCase="'A'">Condition is A</p>
+    <p *ngSwitchCase="'B'">Condition is B</p>
+    <p *ngSwitchDefault>Condition is neither A nor B</p>
+</div>
+
+<p>Template Reference Variable</p>
+
+<input #myInput type="text">
+<button (click)="logInputValue(myInput.value)">Log Value</button>
+
+<p>Ng-Container :</p>
+
+<ng-container *ngIf="condition">
+    <p>Content to be shown if condition is true.</p>
+</ng-container>
+
+
+<p>Ng-For-Index :</p>
+<ul>
+    <li *ngFor="let item of items; let i=index">{{ i + 1 }}. {{ item }}</li>
+</ul>
+
+<p>ngFor-with-ngif</p>
+<div *ngIf="showElement">
+    <ul>
+      <li *ngFor="let item of items">{{ item }}</li>
+    </ul>
+  </div>
+  
